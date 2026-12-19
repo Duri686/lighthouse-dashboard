@@ -929,26 +929,26 @@
       "date": "20261219",
       "desktop": {
         "scores": {
-          "performance": 0.35,
+          "performance": 0.63,
           "accessibility": 0.44,
           "best-practices": 0.74,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 3237,
-          "lcp": 6013,
-          "tbt": 509,
+          "fcp": 2087,
+          "lcp": 3635,
+          "tbt": 114,
           "cls": 0.002,
-          "tti": 7707,
-          "si": 5951,
-          "serverResponseTime": 343,
-          "totalByteWeight": 19764233,
+          "tti": 3544,
+          "si": 3770,
+          "serverResponseTime": 360,
+          "totalByteWeight": 19116868,
           "resourceSizes": {
-            "js": 552240,
-            "css": 35651,
-            "image": 4786560,
-            "font": 102537,
-            "other": 14287535
+            "js": 720547,
+            "css": 71732,
+            "image": 4786380,
+            "font": 102552,
+            "other": 13648012
           }
         },
         "reportFiles": {
@@ -960,26 +960,26 @@
       },
       "mobile": {
         "scores": {
-          "performance": 0.44,
+          "performance": 0.41,
           "accessibility": 0.71,
           "best-practices": 0.75,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 3151,
-          "lcp": 11732,
-          "tbt": 668,
+          "fcp": 3258,
+          "lcp": 12493,
+          "tbt": 793,
           "cls": 0,
-          "tti": 11709,
-          "si": 11548,
+          "tti": 29002,
+          "si": 12078,
           "serverResponseTime": 563,
-          "totalByteWeight": 46449133,
+          "totalByteWeight": 50262211,
           "resourceSizes": {
-            "js": 574302,
-            "css": 36044,
-            "image": 4088259,
-            "font": 102851,
-            "other": 41669914
+            "js": 545049,
+            "css": 36138,
+            "image": 4088251,
+            "font": 102842,
+            "other": 45490221
           }
         },
         "reportFiles": {
