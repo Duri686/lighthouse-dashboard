@@ -935,20 +935,20 @@
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 2418,
-          "lcp": 4817,
-          "tbt": 154,
+          "fcp": 2167,
+          "lcp": 5091,
+          "tbt": 158,
           "cls": 0.002,
-          "tti": 4733,
-          "si": 5254,
-          "serverResponseTime": 341,
-          "totalByteWeight": 22098589,
+          "tti": 5035,
+          "si": 4990,
+          "serverResponseTime": 332,
+          "totalByteWeight": 19764465,
           "resourceSizes": {
-            "js": 543866,
-            "css": 34898,
-            "image": 4786448,
-            "font": 102607,
-            "other": 16632270
+            "js": 551865,
+            "css": 35935,
+            "image": 4786516,
+            "font": 102540,
+            "other": 14287899
           }
         },
         "reportFiles": {
@@ -960,26 +960,26 @@
       },
       "mobile": {
         "scores": {
-          "performance": 0.39,
+          "performance": 0.53,
           "accessibility": 0.71,
           "best-practices": 0.75,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 3153,
-          "lcp": 12549,
-          "tbt": 897,
+          "fcp": 2954,
+          "lcp": 11939,
+          "tbt": 342,
           "cls": 0,
-          "tti": 29035,
-          "si": 12102,
-          "serverResponseTime": 563,
-          "totalByteWeight": 50307951,
+          "tti": 11881,
+          "si": 11503,
+          "serverResponseTime": 562,
+          "totalByteWeight": 49998961,
           "resourceSizes": {
-            "js": 543728,
-            "css": 34847,
-            "image": 4088502,
-            "font": 102850,
-            "other": 45538314
+            "js": 550014,
+            "css": 35972,
+            "image": 4088409,
+            "font": 102855,
+            "other": 45222001
           }
         },
         "reportFiles": {
