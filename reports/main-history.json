@@ -929,26 +929,26 @@
       "date": "20261224",
       "desktop": {
         "scores": {
-          "performance": 0.58,
+          "performance": 0.35,
           "accessibility": 0.44,
           "best-practices": 0.74,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 2521,
-          "lcp": 5531,
-          "tbt": 69,
+          "fcp": 2979,
+          "lcp": 4906,
+          "tbt": 578,
           "cls": 0.002,
-          "tti": 5452,
-          "si": 5454,
-          "serverResponseTime": 333,
-          "totalByteWeight": 21186642,
+          "tti": 6151,
+          "si": 4956,
+          "serverResponseTime": 385,
+          "totalByteWeight": 20048455,
           "resourceSizes": {
-            "js": 553164,
-            "css": 35766,
-            "image": 4786599,
-            "font": 102553,
-            "other": 15708850
+            "js": 712425,
+            "css": 34537,
+            "image": 4786152,
+            "font": 102529,
+            "other": 14583859
           }
         },
         "reportFiles": {
@@ -960,26 +960,26 @@
       },
       "mobile": {
         "scores": {
-          "performance": 0.4,
+          "performance": 0.44,
           "accessibility": 0.71,
-          "best-practices": 0.75,
+          "best-practices": 0.96,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 3421,
-          "lcp": 12461,
-          "tbt": 828,
+          "fcp": 3497,
+          "lcp": 12642,
+          "tbt": 593,
           "cls": 0,
-          "tti": 29114,
-          "si": 12073,
+          "tti": 29130,
+          "si": 12197,
           "serverResponseTime": 563,
-          "totalByteWeight": 49782667,
+          "totalByteWeight": 50325393,
           "resourceSizes": {
-            "js": 524731,
-            "css": 34604,
-            "image": 4088288,
-            "font": 102851,
-            "other": 45032483
+            "js": 531140,
+            "css": 35450,
+            "image": 4088085,
+            "font": 102840,
+            "other": 45568168
           }
         },
         "reportFiles": {
