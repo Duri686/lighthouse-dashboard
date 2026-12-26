@@ -2,72 +2,6 @@
   "reports": [
     {
       "url": "https://www.fadada.com",
-      "date": "20261212",
-      "desktop": {
-        "scores": {
-          "performance": 0.55,
-          "accessibility": 0.44,
-          "best-practices": 0.74,
-          "seo": 0.85
-        },
-        "metrics": {
-          "fcp": 2227,
-          "lcp": 3730,
-          "tbt": 240,
-          "cls": 0.002,
-          "tti": 3665,
-          "si": 3850,
-          "serverResponseTime": 314,
-          "totalByteWeight": 19788626,
-          "resourceSizes": {
-            "js": 700978,
-            "css": 71598,
-            "image": 4786258,
-            "font": 102543,
-            "other": 15139998
-          }
-        },
-        "reportFiles": {
-          "html": "reports/20261212/main/fadada/lhr-fadada-desktop.report.html",
-          "json": "reports/20261212/main/fadada/lhr-fadada-desktop.report.json",
-          "fullHtmlPath": "reports/20261212/main/fadada/lhr-fadada-desktop.report.html",
-          "fullJsonPath": "reports/20261212/main/fadada/lhr-fadada-desktop.report.json"
-        }
-      },
-      "mobile": {
-        "scores": {
-          "performance": 0.48,
-          "accessibility": 0.71,
-          "best-practices": 0.75,
-          "seo": 0.85
-        },
-        "metrics": {
-          "fcp": 3063,
-          "lcp": 12212,
-          "tbt": 472,
-          "cls": 0,
-          "tti": 12190,
-          "si": 11779,
-          "serverResponseTime": 563,
-          "totalByteWeight": 50738906,
-          "resourceSizes": {
-            "js": 526399,
-            "css": 35830,
-            "image": 4088415,
-            "font": 102851,
-            "other": 45985701
-          }
-        },
-        "reportFiles": {
-          "html": "reports/20261212/main/fadada/lhr-fadada-mobile.report.html",
-          "json": "reports/20261212/main/fadada/lhr-fadada-mobile.report.json",
-          "fullHtmlPath": "reports/20261212/main/fadada/lhr-fadada-mobile.report.html",
-          "fullJsonPath": "reports/20261212/main/fadada/lhr-fadada-mobile.report.json"
-        }
-      }
-    },
-    {
-      "url": "https://www.fadada.com",
       "date": "20261213",
       "desktop": {
         "scores": {
@@ -987,6 +921,72 @@
           "json": "reports/20261226/main/fadada/lhr-fadada-mobile.report.json",
           "fullHtmlPath": "reports/20261226/main/fadada/lhr-fadada-mobile.report.html",
           "fullJsonPath": "reports/20261226/main/fadada/lhr-fadada-mobile.report.json"
+        }
+      }
+    },
+    {
+      "url": "https://www.fadada.com",
+      "date": "20261227",
+      "desktop": {
+        "scores": {
+          "performance": 0.51,
+          "accessibility": 0.44,
+          "best-practices": 0.96,
+          "seo": 0.85
+        },
+        "metrics": {
+          "fcp": 2082,
+          "lcp": 3616,
+          "tbt": 307,
+          "cls": 0.002,
+          "tti": 3521,
+          "si": 3717,
+          "serverResponseTime": 278,
+          "totalByteWeight": 19889029,
+          "resourceSizes": {
+            "js": 697089,
+            "css": 35526,
+            "image": 4786131,
+            "font": 102539,
+            "other": 14438791
+          }
+        },
+        "reportFiles": {
+          "html": "reports/20261227/main/fadada/lhr-fadada-desktop.report.html",
+          "json": "reports/20261227/main/fadada/lhr-fadada-desktop.report.json",
+          "fullHtmlPath": "reports/20261227/main/fadada/lhr-fadada-desktop.report.html",
+          "fullJsonPath": "reports/20261227/main/fadada/lhr-fadada-desktop.report.json"
+        }
+      },
+      "mobile": {
+        "scores": {
+          "performance": 0.46,
+          "accessibility": 0.71,
+          "best-practices": 0.75,
+          "seo": 0.85
+        },
+        "metrics": {
+          "fcp": 3034,
+          "lcp": 12175,
+          "tbt": 552,
+          "cls": 0,
+          "tti": 12102,
+          "si": 11771,
+          "serverResponseTime": 563,
+          "totalByteWeight": 49791150,
+          "resourceSizes": {
+            "js": 534057,
+            "css": 35756,
+            "image": 4088195,
+            "font": 102843,
+            "other": 45030589
+          }
+        },
+        "reportFiles": {
+          "html": "reports/20261227/main/fadada/lhr-fadada-mobile.report.html",
+          "json": "reports/20261227/main/fadada/lhr-fadada-mobile.report.json",
+          "fullHtmlPath": "reports/20261227/main/fadada/lhr-fadada-mobile.report.html",
+          "fullJsonPath": "reports/20261227/main/fadada/lhr-fadada-mobile.report.json"
         }
       }
     }
