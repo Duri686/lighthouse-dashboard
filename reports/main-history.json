@@ -929,26 +929,26 @@
       "date": "20261227",
       "desktop": {
         "scores": {
-          "performance": 0.51,
+          "performance": 0.55,
           "accessibility": 0.44,
-          "best-practices": 0.96,
+          "best-practices": 0.74,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 2082,
-          "lcp": 3616,
-          "tbt": 307,
+          "fcp": 2564,
+          "lcp": 5146,
+          "tbt": 153,
           "cls": 0.002,
-          "tti": 3521,
-          "si": 3717,
-          "serverResponseTime": 278,
-          "totalByteWeight": 19889029,
+          "tti": 5079,
+          "si": 5136,
+          "serverResponseTime": 432,
+          "totalByteWeight": 19607623,
           "resourceSizes": {
-            "js": 697089,
-            "css": 35526,
-            "image": 4786131,
-            "font": 102539,
-            "other": 14438791
+            "js": 546567,
+            "css": 35994,
+            "image": 4786368,
+            "font": 102615,
+            "other": 14136369
           }
         },
         "reportFiles": {
@@ -960,26 +960,26 @@
       },
       "mobile": {
         "scores": {
-          "performance": 0.46,
+          "performance": 0.42,
           "accessibility": 0.71,
           "best-practices": 0.75,
           "seo": 0.85
         },
         "metrics": {
-          "fcp": 3034,
-          "lcp": 12175,
-          "tbt": 552,
+          "fcp": 3273,
+          "lcp": 12501,
+          "tbt": 711,
           "cls": 0,
-          "tti": 12102,
-          "si": 11771,
-          "serverResponseTime": 563,
-          "totalByteWeight": 49791150,
+          "tti": 29048,
+          "si": 12053,
+          "serverResponseTime": 562,
+          "totalByteWeight": 50251822,
           "resourceSizes": {
-            "js": 534057,
-            "css": 35756,
-            "image": 4088195,
-            "font": 102843,
-            "other": 45030589
+            "js": 547004,
+            "css": 35907,
+            "image": 4088355,
+            "font": 102851,
+            "other": 45477995
           }
         },
         "reportFiles": {
